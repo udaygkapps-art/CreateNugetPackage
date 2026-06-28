@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+	  <PackageId>uday.06.2026</PackageId>
+	  <version>1.0.0</version>
+	  <Authors>Uday</Authors>
+	  <Company>Uday</Company>
+
+  </PropertyGroup>
+
+</Project>
